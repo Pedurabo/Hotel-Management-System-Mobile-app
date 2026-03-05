@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">HotelManagementApp</string>
+    <string name="title_dashboard">Dashboard</string>
+    <string name="title_bookings">Bookings</string>
+    <string name="title_rooms">Rooms</string>
+    <string name="title_guests">Guests</string>
+    <string name="title_new_booking">New Booking</string>
+    <string name="title_kitchen">Kitchen</string>
+    <string name="title_bar">Bar</string>
+    <string name="title_menu">Restaurant</string>
+    <string name="title_services">Services</string>
+    <string name="title_staff">Staff</string>
+    <string name="action_retry">Retry</string>
+</resources>
